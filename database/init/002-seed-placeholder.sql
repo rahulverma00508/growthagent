@@ -1,0 +1,1 @@
+-- Placeholder for future seed data. M1 intentionally creates no application data.
